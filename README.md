@@ -12,7 +12,7 @@ Vaibhav Vikas Dighe was an equal contributor to the undergraduate capstone, prop
 
 ## Demo
 
-The personal web app is not yet deployed. The original local model and class map have been verified and tested. Redistribution permission must be confirmed before publishing the shared model. Publish only after rights, portfolio framing, and hosted behavior are confirmed.
+[Open the live LeafLens demo](https://aileaflens.streamlit.app/). No sign-in is required. Choose any of the three built-in samples for live inference, or upload a non-sensitive leaf image. On 26 December 2026, all three built-in samples matched their reference labels; signed-out access and inference were verified. This is a limited smoke test, not an independent accuracy benchmark. The original model and class mapping remain unchanged; applicable team attribution and redistribution permissions must be respected.
 
 ## Application features
 
